@@ -1,0 +1,1 @@
+checkout **[Getting started page](https://github.com/krystxf/kbar-angular/wiki/Getting-started)**
