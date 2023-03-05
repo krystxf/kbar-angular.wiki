@@ -1,1 +1,0 @@
-Kbar is fully customizable <kbd>ctrl</kbd> + <kbd>k</kbd> interface for your site.
